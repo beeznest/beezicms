@@ -1,0 +1,175 @@
+from_standard,from_edition,from_key,to_standard,to_edition,to_key,map_type,note,source
+ISO27001,2022,4,HS,2022,4,equivalent,,HS structure
+ISO27001,2022,4.1,HS,2022,4.1,equivalent,,HS structure
+ISO27001,2022,4.2,HS,2022,4.2,equivalent,,HS structure
+ISO27001,2022,4.3,HS,2022,4.3,equivalent,,HS structure
+ISO27001,2022,4.4,HS,2022,4.4,equivalent,,HS structure
+ISO27001,2022,5,HS,2022,5,equivalent,,HS structure
+ISO27001,2022,5.1,HS,2022,5.1,equivalent,,HS structure
+ISO27001,2022,5.2,HS,2022,5.2,equivalent,,HS structure
+ISO27001,2022,5.3,HS,2022,5.3,equivalent,,HS structure
+ISO27001,2022,6,HS,2022,6,equivalent,,HS structure
+ISO27001,2022,6.1,HS,2022,6.1,equivalent,,HS structure
+ISO27001,2022,6.1.1,HS,2022,6.1,split,General part of 6.1,HS structure
+ISO27001,2022,6.1.2,HS,2022,6.1,extends,"Information security risk assessment, specific to ISO/IEC 27001",HS structure
+ISO27001,2022,6.1.3,HS,2022,6.1,extends,"Risk treatment and SoA, specific to ISO/IEC 27001",HS structure
+ISO27001,2022,6.2,HS,2022,6.2,equivalent,,HS structure
+ISO27001,2022,6.3,HS,2022,6.3,equivalent,,HS structure
+ISO27001,2022,7,HS,2022,7,equivalent,,HS structure
+ISO27001,2022,7.1,HS,2022,7.1,equivalent,,HS structure
+ISO27001,2022,7.2,HS,2022,7.2,equivalent,,HS structure
+ISO27001,2022,7.3,HS,2022,7.3,equivalent,,HS structure
+ISO27001,2022,7.4,HS,2022,7.4,equivalent,,HS structure
+ISO27001,2022,7.5,HS,2022,7.5,equivalent,,HS structure
+ISO27001,2022,7.5.1,HS,2022,7.5.1,equivalent,,HS structure
+ISO27001,2022,7.5.2,HS,2022,7.5.2,equivalent,,HS structure
+ISO27001,2022,7.5.3,HS,2022,7.5.3,equivalent,,HS structure
+ISO27001,2022,8,HS,2022,8,equivalent,,HS structure
+ISO27001,2022,8.1,HS,2022,8.1,equivalent,,HS structure
+ISO27001,2022,8.2,HS,2022,8.1,extends,Operational risk assessment,HS structure
+ISO27001,2022,8.3,HS,2022,8.1,extends,Operational risk treatment,HS structure
+ISO27001,2022,9,HS,2022,9,equivalent,,HS structure
+ISO27001,2022,9.1,HS,2022,9.1,equivalent,,HS structure
+ISO27001,2022,9.2,HS,2022,9.2,equivalent,,HS structure
+ISO27001,2022,9.2.1,HS,2022,9.2.1,equivalent,,HS structure
+ISO27001,2022,9.2.2,HS,2022,9.2.2,equivalent,,HS structure
+ISO27001,2022,9.3,HS,2022,9.3,equivalent,,HS structure
+ISO27001,2022,9.3.1,HS,2022,9.3.1,equivalent,,HS structure
+ISO27001,2022,9.3.2,HS,2022,9.3.2,equivalent,,HS structure
+ISO27001,2022,9.3.3,HS,2022,9.3.3,equivalent,,HS structure
+ISO27001,2022,10,HS,2022,10,equivalent,,HS structure
+ISO27001,2022,10.1,HS,2022,10.1,equivalent,,HS structure
+ISO27001,2022,10.2,HS,2022,10.2,equivalent,,HS structure
+ISO9001,2026,4,HS,2022,4,equivalent,,HS structure
+ISO9001,2026,4.1,HS,2022,4.1,equivalent,,HS structure
+ISO9001,2026,4.2,HS,2022,4.2,equivalent,,HS structure
+ISO9001,2026,4.3,HS,2022,4.3,equivalent,,HS structure
+ISO9001,2026,4.4,HS,2022,4.4,equivalent,,HS structure
+ISO9001,2026,5,HS,2022,5,equivalent,,HS structure
+ISO9001,2026,5.1,HS,2022,5.1,equivalent,,HS structure
+ISO9001,2026,5.1.1,HS,2022,5.1,split,,HS structure
+ISO9001,2026,5.1.2,HS,2022,5.1,extends,Customer focus,HS structure
+ISO9001,2026,5.2,HS,2022,5.2,equivalent,,HS structure
+ISO9001,2026,5.3,HS,2022,5.3,equivalent,,HS structure
+ISO9001,2026,6,HS,2022,6,equivalent,,HS structure
+ISO9001,2026,6.1,HS,2022,6.1,equivalent,,HS structure
+ISO9001,2026,6.1.1,HS,2022,6.1,split,,HS structure
+ISO9001,2026,6.1.2,HS,2022,6.1,split,,HS structure
+ISO9001,2026,6.1.3,HS,2022,6.1,split,,HS structure
+ISO9001,2026,6.2,HS,2022,6.2,equivalent,,HS structure
+ISO9001,2026,6.3,HS,2022,6.3,equivalent,,HS structure
+ISO9001,2026,7,HS,2022,7,equivalent,,HS structure
+ISO9001,2026,7.1,HS,2022,7.1,equivalent,,HS structure
+ISO9001,2026,7.1.1,HS,2022,7.1,split,,HS structure
+ISO9001,2026,7.1.2,HS,2022,7.1,extends,,HS structure
+ISO9001,2026,7.1.3,HS,2022,7.1,extends,,HS structure
+ISO9001,2026,7.1.4,HS,2022,7.1,extends,,HS structure
+ISO9001,2026,7.1.5,HS,2022,7.1,extends,,HS structure
+ISO9001,2026,7.1.6,HS,2022,7.1,extends,,HS structure
+ISO9001,2026,7.2,HS,2022,7.2,equivalent,,HS structure
+ISO9001,2026,7.3,HS,2022,7.3,equivalent,,HS structure
+ISO9001,2026,7.4,HS,2022,7.4,equivalent,,HS structure
+ISO9001,2026,7.5,HS,2022,7.5,equivalent,,HS structure
+ISO9001,2026,7.5.1,HS,2022,7.5.1,equivalent,,HS structure
+ISO9001,2026,7.5.2,HS,2022,7.5.2,equivalent,,HS structure
+ISO9001,2026,7.5.3,HS,2022,7.5.3,equivalent,,HS structure
+ISO9001,2026,8,HS,2022,8,equivalent,,HS structure
+ISO9001,2026,8.1,HS,2022,8.1,equivalent,,HS structure
+ISO9001,2026,8.2,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.2.1,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.2.2,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.2.3,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.2.4,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.1,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.2,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.3,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.4,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.5,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.3.6,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.4,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.4.1,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.4.2,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.4.3,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.1,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.2,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.3,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.4,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.5,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.5.6,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.6,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,8.7,HS,2022,8.1,extends,Quality-specific operational requirement,HS structure
+ISO9001,2026,9,HS,2022,9,equivalent,,HS structure
+ISO9001,2026,9.1,HS,2022,9.1,equivalent,,HS structure
+ISO9001,2026,9.1.1,HS,2022,9.1,split,,HS structure
+ISO9001,2026,9.1.2,HS,2022,9.1,extends,Customer satisfaction,HS structure
+ISO9001,2026,9.1.3,HS,2022,9.1,split,,HS structure
+ISO9001,2026,9.2,HS,2022,9.2,equivalent,,HS structure
+ISO9001,2026,9.2.1,HS,2022,9.2.1,equivalent,,HS structure
+ISO9001,2026,9.2.2,HS,2022,9.2.2,equivalent,,HS structure
+ISO9001,2026,9.3,HS,2022,9.3,equivalent,,HS structure
+ISO9001,2026,9.3.1,HS,2022,9.3.1,equivalent,,HS structure
+ISO9001,2026,9.3.2,HS,2022,9.3.2,equivalent,,HS structure
+ISO9001,2026,9.3.3,HS,2022,9.3.3,equivalent,,HS structure
+ISO9001,2026,10,HS,2022,10,equivalent,,HS structure
+ISO9001,2026,10.1,HS,2022,10.1,equivalent,,HS structure
+ISO9001,2026,10.2,HS,2022,10.2,equivalent,,HS structure
+ISO42001,2023,4,HS,2022,4,equivalent,,HS structure
+ISO42001,2023,4.1,HS,2022,4.1,equivalent,,HS structure
+ISO42001,2023,4.2,HS,2022,4.2,equivalent,,HS structure
+ISO42001,2023,4.3,HS,2022,4.3,equivalent,,HS structure
+ISO42001,2023,4.4,HS,2022,4.4,equivalent,,HS structure
+ISO42001,2023,5,HS,2022,5,equivalent,,HS structure
+ISO42001,2023,5.1,HS,2022,5.1,equivalent,,HS structure
+ISO42001,2023,5.2,HS,2022,5.2,equivalent,,HS structure
+ISO42001,2023,5.3,HS,2022,5.3,equivalent,,HS structure
+ISO42001,2023,6,HS,2022,6,equivalent,,HS structure
+ISO42001,2023,6.1,HS,2022,6.1,equivalent,,HS structure
+ISO42001,2023,6.1.1,HS,2022,6.1,split,General part of 6.1,HS structure
+ISO42001,2023,6.1.2,HS,2022,6.1,extends,AI risk assessment,HS structure
+ISO42001,2023,6.1.3,HS,2022,6.1,extends,AI risk treatment and SoA,HS structure
+ISO42001,2023,6.1.4,HS,2022,6.1,extends,AI system impact assessment,HS structure
+ISO42001,2023,6.2,HS,2022,6.2,equivalent,,HS structure
+ISO42001,2023,6.3,HS,2022,6.3,equivalent,,HS structure
+ISO42001,2023,7,HS,2022,7,equivalent,,HS structure
+ISO42001,2023,7.1,HS,2022,7.1,equivalent,,HS structure
+ISO42001,2023,7.2,HS,2022,7.2,equivalent,,HS structure
+ISO42001,2023,7.3,HS,2022,7.3,equivalent,,HS structure
+ISO42001,2023,7.4,HS,2022,7.4,equivalent,,HS structure
+ISO42001,2023,7.5,HS,2022,7.5,equivalent,,HS structure
+ISO42001,2023,7.5.1,HS,2022,7.5.1,equivalent,,HS structure
+ISO42001,2023,7.5.2,HS,2022,7.5.2,equivalent,,HS structure
+ISO42001,2023,7.5.3,HS,2022,7.5.3,equivalent,,HS structure
+ISO42001,2023,8,HS,2022,8,equivalent,,HS structure
+ISO42001,2023,8.1,HS,2022,8.1,equivalent,,HS structure
+ISO42001,2023,8.2,HS,2022,8.1,extends,Operational AI risk assessment,HS structure
+ISO42001,2023,8.3,HS,2022,8.1,extends,Operational AI risk treatment,HS structure
+ISO42001,2023,8.4,HS,2022,8.1,extends,Operational AI system impact assessment,HS structure
+ISO42001,2023,9,HS,2022,9,equivalent,,HS structure
+ISO42001,2023,9.1,HS,2022,9.1,equivalent,,HS structure
+ISO42001,2023,9.2,HS,2022,9.2,equivalent,,HS structure
+ISO42001,2023,9.2.1,HS,2022,9.2.1,equivalent,,HS structure
+ISO42001,2023,9.2.2,HS,2022,9.2.2,equivalent,,HS structure
+ISO42001,2023,9.3,HS,2022,9.3,equivalent,,HS structure
+ISO42001,2023,9.3.1,HS,2022,9.3.1,equivalent,,HS structure
+ISO42001,2023,9.3.2,HS,2022,9.3.2,equivalent,,HS structure
+ISO42001,2023,9.3.3,HS,2022,9.3.3,equivalent,,HS structure
+ISO42001,2023,10,HS,2022,10,equivalent,,HS structure
+ISO42001,2023,10.1,HS,2022,10.1,equivalent,,HS structure
+ISO42001,2023,10.2,HS,2022,10.2,equivalent,,HS structure
+ISO27001,2022,A.5.1,ISO42001,2023,A.2.2,related,Policies,BeezNest judgement (optional)
+ISO27001,2022,A.5.2,ISO42001,2023,A.3.2,related,Roles,BeezNest judgement (optional)
+ISO27001,2022,A.6.8,ISO42001,2023,A.3.3,related,Reporting,BeezNest judgement (optional)
+ISO27001,2022,A.5.9,ISO42001,2023,A.4.2,related,Inventory of resources,BeezNest judgement (optional)
+ISO27001,2022,A.5.19,ISO42001,2023,A.10.3,related,Suppliers,BeezNest judgement (optional)
+ISO27001,2022,A.5.20,ISO42001,2023,A.10.2,related,Responsibilities in agreements,BeezNest judgement (optional)
+ISO27001,2022,A.5.24,ISO42001,2023,A.8.4,related,Incidents,BeezNest judgement (optional)
+ISO27001,2022,A.6.3,ISO42001,2023,A.4.6,related,People and competence,BeezNest judgement (optional)
+ISO27001,2022,A.8.15,ISO42001,2023,A.6.2.8,related,Logging,BeezNest judgement (optional)
+ISO27001,2022,A.8.25,ISO42001,2023,A.6.1.3,related,Development life cycle,BeezNest judgement (optional)
+ISO27001,2022,A.8.29,ISO42001,2023,A.6.2.4,related,Testing and validation,BeezNest judgement (optional)
+ISO27001,2022,A.5.34,ISO42001,2023,A.5.4,related,Impact on individuals,BeezNest judgement (optional)
+ISO27001,2022,A.5.19,ISO9001,2026,8.4.1,related,External providers,BeezNest judgement (optional)
+ISO27001,2022,A.8.32,ISO9001,2026,8.5.6,related,Changes,BeezNest judgement (optional)
+ISO27001,2022,A.5.31,ISO9001,2026,8.2.2,related,Legal requirements for products and services,BeezNest judgement (optional)

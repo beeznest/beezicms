@@ -1,0 +1,140 @@
+req_key,parent_key,kind,title,is_paraphrase,doc_info,soa_line,auditable,position
+4,,clause,Context of the organisation,1,,0,0,10
+4.1,4,clause,Understanding the organisation and its context,1,,0,1,20
+4.2,4,clause,Needs and expectations of interested parties,1,,0,1,30
+4.3,4,clause,Scope of the ISMS,1,M,0,1,40
+4.4,4,clause,The ISMS and its processes,1,,0,1,50
+5,,clause,Leadership,1,,0,0,60
+5.1,5,clause,Leadership and commitment,1,,0,1,70
+5.2,5,clause,Information security policy,1,M,0,1,80
+5.3,5,clause,"Roles, responsibilities and authorities",1,,0,1,90
+6,,clause,Planning,1,,0,0,100
+6.1,6,clause,Actions to address risks and opportunities,1,,0,0,110
+6.1.1,6.1,clause,Risks and opportunities - general,1,,0,1,120
+6.1.2,6.1,clause,Information security risk assessment process,1,R,0,1,130
+6.1.3,6.1,clause,Information security risk treatment process and SoA,1,MR,0,1,140
+6.2,6,clause,Information security objectives and plans,1,M,0,1,150
+6.3,6,clause,Planning of changes,1,,0,1,160
+7,,clause,Support,1,,0,0,170
+7.1,7,clause,Resources,1,,0,1,180
+7.2,7,clause,Competence,1,R,0,1,190
+7.3,7,clause,Awareness,1,,0,1,200
+7.4,7,clause,Communication,1,,0,1,210
+7.5,7,clause,Documented information,1,,0,0,220
+7.5.1,7.5,clause,Documented information - general,1,M,0,1,230
+7.5.2,7.5,clause,Creating and updating documented information,1,,0,1,240
+7.5.3,7.5,clause,Controlling documented information,1,,0,1,250
+8,,clause,Operation,1,,0,0,260
+8.1,8,clause,Operational planning and control,1,R,0,1,270
+8.2,8,clause,Performing information security risk assessments,1,R,0,1,280
+8.3,8,clause,Implementing information security risk treatment,1,R,0,1,290
+9,,clause,Performance evaluation,1,,0,0,300
+9.1,9,clause,"Monitoring, measurement, analysis and evaluation",1,R,0,1,310
+9.2,9,clause,Internal audit,1,,0,0,320
+9.2.1,9.2,clause,Internal audit - general,1,,0,1,330
+9.2.2,9.2,clause,Internal audit programme,1,R,0,1,340
+9.3,9,clause,Management review,1,,0,0,350
+9.3.1,9.3,clause,Management review - general,1,,0,1,360
+9.3.2,9.3,clause,Inputs to management review,1,,0,1,370
+9.3.3,9.3,clause,Results of management review,1,R,0,1,380
+10,,clause,Improvement,1,,0,0,390
+10.1,10,clause,Continual improvement,1,,0,1,400
+10.2,10,clause,Nonconformity and corrective action,1,R,0,1,410
+A,,control_group,Annex A reference controls,1,,0,0,1000
+A.5,A,control_group,Organisational controls,1,,0,0,1010
+A.5.1,A.5,control,Information security policy set and topic-specific policies,1,,1,1,1020
+A.5.2,A.5,control,Assignment of security roles and responsibilities,1,,1,1,1030
+A.5.3,A.5,control,Separating conflicting duties,1,,1,1,1040
+A.5.4,A.5,control,Management's security responsibilities,1,,1,1,1050
+A.5.5,A.5,control,Relations with authorities,1,,1,1,1060
+A.5.6,A.5,control,Relations with special interest groups,1,,1,1,1070
+A.5.7,A.5,control,Collecting and analysing threat information,1,,1,1,1080
+A.5.8,A.5,control,Security within project management,1,,1,1,1090
+A.5.9,A.5,control,Inventory of information and associated assets,1,,1,1,1100
+A.5.10,A.5,control,Rules for acceptable use of information and assets,1,,1,1,1110
+A.5.11,A.5,control,Return of assets on departure,1,,1,1,1120
+A.5.12,A.5,control,Classifying information,1,,1,1,1130
+A.5.13,A.5,control,Labelling information,1,,1,1,1140
+A.5.14,A.5,control,Transferring information,1,,1,1,1150
+A.5.15,A.5,control,Controlling access,1,,1,1,1160
+A.5.16,A.5,control,Managing identities,1,,1,1,1170
+A.5.17,A.5,control,Managing authentication information,1,,1,1,1180
+A.5.18,A.5,control,"Granting, reviewing and removing access rights",1,,1,1,1190
+A.5.19,A.5,control,Security in supplier relationships,1,,1,1,1200
+A.5.20,A.5,control,Security requirements in supplier agreements,1,,1,1,1210
+A.5.21,A.5,control,Security in the ICT supply chain,1,,1,1,1220
+A.5.22,A.5,control,"Monitoring, review and change management of supplier services",1,,1,1,1230
+A.5.23,A.5,control,Security of cloud service use,1,,1,1,1240
+A.5.24,A.5,control,Planning and preparing for incident management,1,,1,1,1250
+A.5.25,A.5,control,Assessing and deciding on security events,1,,1,1,1260
+A.5.26,A.5,control,Responding to security incidents,1,,1,1,1270
+A.5.27,A.5,control,Learning lessons from security incidents,1,,1,1,1280
+A.5.28,A.5,control,Collecting evidence,1,,1,1,1290
+A.5.29,A.5,control,Security during disruption,1,,1,1,1300
+A.5.30,A.5,control,ICT readiness for business continuity,1,,1,1,1310
+A.5.31,A.5,control,"Identifying legal, statutory, regulatory and contractual requirements",1,,1,1,1320
+A.5.32,A.5,control,Intellectual property rights,1,,1,1,1330
+A.5.33,A.5,control,Protecting records,1,,1,1,1340
+A.5.34,A.5,control,Privacy and protection of personal data,1,,1,1,1350
+A.5.35,A.5,control,Independent review of information security,1,,1,1,1360
+A.5.36,A.5,control,"Compliance with security policies, rules and standards",1,,1,1,1370
+A.5.37,A.5,control,Documented operating procedures,1,,1,1,1380
+A.6,A,control_group,People controls,1,,0,0,1390
+A.6.1,A.6,control,Background screening,1,,1,1,1400
+A.6.2,A.6,control,Employment terms and conditions,1,,1,1,1410
+A.6.3,A.6,control,"Security awareness, education and training",1,,1,1,1420
+A.6.4,A.6,control,Disciplinary process,1,,1,1,1430
+A.6.5,A.6,control,Responsibilities after termination or change of employment,1,,1,1,1440
+A.6.6,A.6,control,Confidentiality and non-disclosure agreements,1,,1,1,1450
+A.6.7,A.6,control,Remote working security,1,,1,1,1460
+A.6.8,A.6,control,Reporting security events,1,,1,1,1470
+A.7,A,control_group,Physical controls,1,,0,0,1480
+A.7.1,A.7,control,Physical security perimeters,1,,1,1,1490
+A.7.2,A.7,control,Physical entry controls,1,,1,1,1500
+A.7.3,A.7,control,"Securing offices, rooms and facilities",1,,1,1,1510
+A.7.4,A.7,control,Monitoring physical security,1,,1,1,1520
+A.7.5,A.7,control,Protection against physical and environmental threats,1,,1,1,1530
+A.7.6,A.7,control,Working in secure areas,1,,1,1,1540
+A.7.7,A.7,control,Clear desk and clear screen,1,,1,1,1550
+A.7.8,A.7,control,Siting and protecting equipment,1,,1,1,1560
+A.7.9,A.7,control,Security of assets off-premises,1,,1,1,1570
+A.7.10,A.7,control,Managing storage media,1,,1,1,1580
+A.7.11,A.7,control,Supporting utilities,1,,1,1,1590
+A.7.12,A.7,control,Cabling security,1,,1,1,1600
+A.7.13,A.7,control,Maintaining equipment,1,,1,1,1610
+A.7.14,A.7,control,Secure disposal or reuse of equipment,1,,1,1,1620
+A.8,A,control_group,Technological controls,1,,0,0,1630
+A.8.1,A.8,control,User endpoint devices,1,,1,1,1640
+A.8.2,A.8,control,Privileged access rights,1,,1,1,1650
+A.8.3,A.8,control,Restricting access to information,1,,1,1,1660
+A.8.4,A.8,control,Access to source code,1,,1,1,1670
+A.8.5,A.8,control,Secure authentication,1,,1,1,1680
+A.8.6,A.8,control,Capacity management,1,,1,1,1690
+A.8.7,A.8,control,Protection against malware,1,,1,1,1700
+A.8.8,A.8,control,Managing technical vulnerabilities,1,,1,1,1710
+A.8.9,A.8,control,Configuration management,1,,1,1,1720
+A.8.10,A.8,control,Deleting information,1,,1,1,1730
+A.8.11,A.8,control,Data masking,1,,1,1,1740
+A.8.12,A.8,control,Preventing data leakage,1,,1,1,1750
+A.8.13,A.8,control,Information backup,1,,1,1,1760
+A.8.14,A.8,control,Redundancy of processing facilities,1,,1,1,1770
+A.8.15,A.8,control,Logging,1,,1,1,1780
+A.8.16,A.8,control,Monitoring activities,1,,1,1,1790
+A.8.17,A.8,control,Clock synchronisation,1,,1,1,1800
+A.8.18,A.8,control,Use of privileged utility programs,1,,1,1,1810
+A.8.19,A.8,control,Installing software on operational systems,1,,1,1,1820
+A.8.20,A.8,control,Network security,1,,1,1,1830
+A.8.21,A.8,control,Security of network services,1,,1,1,1840
+A.8.22,A.8,control,Segregating networks,1,,1,1,1850
+A.8.23,A.8,control,Web filtering,1,,1,1,1860
+A.8.24,A.8,control,Use of cryptography,1,,1,1,1870
+A.8.25,A.8,control,Secure development life cycle,1,,1,1,1880
+A.8.26,A.8,control,Application security requirements,1,,1,1,1890
+A.8.27,A.8,control,Secure system architecture and engineering principles,1,,1,1,1900
+A.8.28,A.8,control,Secure coding,1,,1,1,1910
+A.8.29,A.8,control,Security testing in development and acceptance,1,,1,1,1920
+A.8.30,A.8,control,Outsourced development,1,,1,1,1930
+A.8.31,A.8,control,"Separating development, test and production environments",1,,1,1,1940
+A.8.32,A.8,control,Change management,1,,1,1,1950
+A.8.33,A.8,control,Test information,1,,1,1,1960
+A.8.34,A.8,control,Protecting information systems during audit testing,1,,1,1,1970

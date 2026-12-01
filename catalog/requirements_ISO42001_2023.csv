@@ -1,0 +1,94 @@
+req_key,parent_key,kind,title,is_paraphrase,doc_info,soa_line,auditable,position
+4,,clause,Context of the organisation,1,,0,0,10
+4.1,4,clause,Understanding the organisation and its context,1,,0,1,20
+4.2,4,clause,Needs and expectations of interested parties,1,,0,1,30
+4.3,4,clause,Scope of the AI management system,1,M,0,1,40
+4.4,4,clause,The AI management system and its processes,1,,0,1,50
+5,,clause,Leadership,1,,0,0,60
+5.1,5,clause,Leadership and commitment,1,,0,1,70
+5.2,5,clause,AI policy,1,M,0,1,80
+5.3,5,clause,"Roles, responsibilities and authorities",1,,0,1,90
+6,,clause,Planning,1,,0,0,100
+6.1,6,clause,Actions to address risks and opportunities,1,,0,0,110
+6.1.1,6.1,clause,Risks and opportunities - general,1,,0,1,120
+6.1.2,6.1,clause,AI risk assessment process,1,R,0,1,130
+6.1.3,6.1,clause,AI risk treatment process and SoA,1,MR,0,1,140
+6.1.4,6.1,clause,AI system impact assessment process,1,R,0,1,150
+6.2,6,clause,AI objectives and plans,1,MR,0,1,160
+6.3,6,clause,Planning of changes,1,,0,1,170
+7,,clause,Support,1,,0,0,180
+7.1,7,clause,Resources,1,,0,1,190
+7.2,7,clause,Competence,1,R,0,1,200
+7.3,7,clause,Awareness,1,,0,1,210
+7.4,7,clause,Communication,1,,0,1,220
+7.5,7,clause,Documented information,1,,0,0,230
+7.5.1,7.5,clause,Documented information - general,1,M,0,1,240
+7.5.2,7.5,clause,Creating and updating documented information,1,,0,1,250
+7.5.3,7.5,clause,Controlling documented information,1,,0,1,260
+8,,clause,Operation,1,,0,0,270
+8.1,8,clause,Operational planning and control,1,R,0,1,280
+8.2,8,clause,Performing AI risk assessments,1,R,0,1,290
+8.3,8,clause,Implementing AI risk treatment,1,R,0,1,300
+8.4,8,clause,Performing AI system impact assessments,1,R,0,1,310
+9,,clause,Performance evaluation,1,,0,0,320
+9.1,9,clause,"Monitoring, measurement, analysis and evaluation",1,R,0,1,330
+9.2,9,clause,Internal audit,1,,0,0,340
+9.2.1,9.2,clause,Internal audit - general,1,,0,1,350
+9.2.2,9.2,clause,Internal audit programme,1,R,0,1,360
+9.3,9,clause,Management review,1,,0,0,370
+9.3.1,9.3,clause,Management review - general,1,,0,1,380
+9.3.2,9.3,clause,Inputs to management review,1,,0,1,390
+9.3.3,9.3,clause,Results of management review,1,R,0,1,400
+10,,clause,Improvement,1,,0,0,410
+10.1,10,clause,Continual improvement,1,,0,1,420
+10.2,10,clause,Nonconformity and corrective action,1,R,0,1,430
+A,,control_group,Annex A reference control objectives and controls,1,,0,0,1000
+A.2,A,control_group,Policies related to AI,1,,0,0,1010
+A.2.2,A.2,control,AI policy,1,,1,1,1020
+A.2.3,A.2,control,Alignment of the AI policy with other policies,1,,1,1,1030
+A.2.4,A.2,control,Reviewing the AI policy,1,,1,1,1040
+A.3,A,control_group,Internal organisation,1,,0,0,1050
+A.3.2,A.3,control,AI roles and responsibilities,1,,1,1,1060
+A.3.3,A.3,control,Reporting concerns,1,,1,1,1070
+A.4,A,control_group,Resources for AI systems,1,,0,0,1080
+A.4.2,A.4,control,Documenting resources,1,,1,1,1090
+A.4.3,A.4,control,Data resources,1,,1,1,1100
+A.4.4,A.4,control,Tooling resources,1,,1,1,1110
+A.4.5,A.4,control,System and computing resources,1,,1,1,1120
+A.4.6,A.4,control,Human resources,1,,1,1,1130
+A.5,A,control_group,Assessing impacts of AI systems,1,,0,0,1140
+A.5.2,A.5,control,Impact assessment process,1,,1,1,1150
+A.5.3,A.5,control,Documenting impact assessments,1,,1,1,1160
+A.5.4,A.5,control,Impact on individuals or groups,1,,1,1,1170
+A.5.5,A.5,control,Societal impact,1,,1,1,1180
+A.6,A,control_group,AI system life cycle,1,,0,0,1190
+A.6.1,A.6,control_group,Guidance for AI system development,1,,0,0,1200
+A.6.1.2,A.6.1,control,Objectives for responsible development,1,,1,1,1210
+A.6.1.3,A.6.1,control,Processes for responsible design and development,1,,1,1,1220
+A.6.2,A.6,control_group,AI system life cycle stages,1,,0,0,1230
+A.6.2.2,A.6.2,control,Requirements and specification,1,,1,1,1240
+A.6.2.3,A.6.2,control,Documenting design and development,1,,1,1,1250
+A.6.2.4,A.6.2,control,Verification and validation,1,,1,1,1260
+A.6.2.5,A.6.2,control,Deployment,1,,1,1,1270
+A.6.2.6,A.6.2,control,Operation and monitoring,1,,1,1,1280
+A.6.2.7,A.6.2,control,Technical documentation,1,,1,1,1290
+A.6.2.8,A.6.2,control,Recording event logs,1,,1,1,1300
+A.7,A,control_group,Data for AI systems,1,,0,0,1310
+A.7.2,A.7,control,Data for development and enhancement,1,,1,1,1320
+A.7.3,A.7,control,Acquiring data,1,,1,1,1330
+A.7.4,A.7,control,Data quality,1,,1,1,1340
+A.7.5,A.7,control,Data provenance,1,,1,1,1350
+A.7.6,A.7,control,Data preparation,1,,1,1,1360
+A.8,A,control_group,Information for interested parties,1,,0,0,1370
+A.8.2,A.8,control,System documentation and information for users,1,,1,1,1380
+A.8.3,A.8,control,External reporting,1,,1,1,1390
+A.8.4,A.8,control,Communicating incidents,1,,1,1,1400
+A.8.5,A.8,control,Information for interested parties,1,,1,1,1410
+A.9,A,control_group,Use of AI systems,1,,0,0,1420
+A.9.2,A.9,control,Processes for responsible use,1,,1,1,1430
+A.9.3,A.9,control,Objectives for responsible use,1,,1,1,1440
+A.9.4,A.9,control,Intended use,1,,1,1,1450
+A.10,A,control_group,Third-party and customer relationships,1,,0,0,1460
+A.10.2,A.10,control,Allocating responsibilities,1,,1,1,1470
+A.10.3,A.10,control,Suppliers,1,,1,1,1480
+A.10.4,A.10,control,Customers,1,,1,1,1490

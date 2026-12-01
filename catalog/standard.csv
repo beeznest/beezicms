@@ -1,0 +1,5 @@
+code,edition,label,amendments,has_soa,has_ai_features,is_pseudo,catalog_version
+HS,2022,"Harmonized structure for management system standards (ISO/IEC Directives Part 1, Annex SL, Appendix 2)",,0,0,1,beeznest-2026-11-04
+ISO27001,2022,Information security management systems - requirements,Amd 1:2024 (climate action changes),1,0,0,beeznest-2026-11-04
+ISO9001,2026,Quality management systems - requirements,,0,0,0,beeznest-2026-11-04
+ISO42001,2023,Artificial intelligence management systems - requirements,,1,1,0,beeznest-2026-11-04

@@ -1,0 +1,37 @@
+req_key,parent_key,kind,title,is_paraphrase,doc_info,soa_line,auditable,position
+4,,clause,Context of the organisation,1,,0,0,10
+4.1,4,clause,Understanding the organisation and its context,1,,0,1,20
+4.2,4,clause,Needs and expectations of interested parties,1,,0,1,30
+4.3,4,clause,Scope of the management system,1,,0,1,40
+4.4,4,clause,The management system and its processes,1,,0,1,50
+5,,clause,Leadership,1,,0,0,60
+5.1,5,clause,Leadership and commitment,1,,0,1,70
+5.2,5,clause,Policy,1,,0,1,80
+5.3,5,clause,"Roles, responsibilities and authorities",1,,0,1,90
+6,,clause,Planning,1,,0,0,100
+6.1,6,clause,Actions to address risks and opportunities,1,,0,1,110
+6.2,6,clause,Objectives and plans to achieve them,1,,0,1,120
+6.3,6,clause,Planning of changes,1,,0,1,130
+7,,clause,Support,1,,0,0,140
+7.1,7,clause,Resources,1,,0,1,150
+7.2,7,clause,Competence,1,,0,1,160
+7.3,7,clause,Awareness,1,,0,1,170
+7.4,7,clause,Communication,1,,0,1,180
+7.5,7,clause,Documented information,1,,0,0,190
+7.5.1,7.5,clause,Documented information - general,1,,0,1,200
+7.5.2,7.5,clause,Creating and updating documented information,1,,0,1,210
+7.5.3,7.5,clause,Controlling documented information,1,,0,1,220
+8,,clause,Operation,1,,0,0,230
+8.1,8,clause,Operational planning and control,1,,0,1,240
+9,,clause,Performance evaluation,1,,0,0,250
+9.1,9,clause,"Monitoring, measurement, analysis and evaluation",1,,0,1,260
+9.2,9,clause,Internal audit,1,,0,0,270
+9.2.1,9.2,clause,Internal audit - general,1,,0,1,280
+9.2.2,9.2,clause,Internal audit programme,1,,0,1,290
+9.3,9,clause,Management review,1,,0,0,300
+9.3.1,9.3,clause,Management review - general,1,,0,1,310
+9.3.2,9.3,clause,Inputs to management review,1,,0,1,320
+9.3.3,9.3,clause,Results of management review,1,,0,1,330
+10,,clause,Improvement,1,,0,0,340
+10.1,10,clause,Continual improvement,1,,0,1,350
+10.2,10,clause,Nonconformity and corrective action,1,,0,1,360

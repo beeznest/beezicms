@@ -1,0 +1,76 @@
+req_key,parent_key,kind,title,is_paraphrase,doc_info,soa_line,auditable,position
+4,,clause,Context of the organisation,1,,0,0,10
+4.1,4,clause,Understanding the organisation and its context,1,,0,1,20
+4.2,4,clause,Needs and expectations of interested parties,1,,0,1,30
+4.3,4,clause,Scope of the QMS,1,M,0,1,40
+4.4,4,clause,The QMS and its processes,1,MR,0,1,50
+5,,clause,Leadership,1,,0,0,60
+5.1,5,clause,Leadership and commitment,1,,0,0,70
+5.1.1,5.1,clause,Leadership and commitment - general,1,,0,1,80
+5.1.2,5.1,clause,Customer focus,1,,0,1,90
+5.2,5,clause,Quality policy,1,M,0,1,100
+5.3,5,clause,"Roles, responsibilities and authorities",1,,0,1,110
+6,,clause,Planning,1,,0,0,120
+6.1,6,clause,Actions to address risks and opportunities,1,,0,0,130
+6.1.1,6.1,clause,Determining risks and opportunities,1,,0,1,140
+6.1.2,6.1,clause,Actions on risks,1,,0,1,150
+6.1.3,6.1,clause,Actions on opportunities,1,,0,1,160
+6.2,6,clause,Quality objectives and plans,1,M,0,1,170
+6.3,6,clause,Planning of changes,1,,0,1,180
+7,,clause,Support,1,,0,0,190
+7.1,7,clause,Resources,1,,0,0,200
+7.1.1,7.1,clause,Resources - general,1,,0,1,210
+7.1.2,7.1,clause,People,1,,0,1,220
+7.1.3,7.1,clause,Infrastructure,1,,0,1,230
+7.1.4,7.1,clause,Environment for operating processes,1,,0,1,240
+7.1.5,7.1,clause,Monitoring and measuring resources,1,R,0,1,250
+7.1.6,7.1,clause,Organisational knowledge,1,,0,1,260
+7.2,7,clause,Competence,1,R,0,1,270
+7.3,7,clause,Awareness,1,,0,1,280
+7.4,7,clause,Communication,1,,0,1,290
+7.5,7,clause,Documented information,1,,0,0,300
+7.5.1,7.5,clause,Documented information - general,1,M,0,1,310
+7.5.2,7.5,clause,Creating and updating documented information,1,,0,1,320
+7.5.3,7.5,clause,Controlling documented information,1,,0,1,330
+8,,clause,Operation,1,,0,0,340
+8.1,8,clause,Operational planning and control,1,MR,0,1,350
+8.2,8,clause,Requirements for products and services,1,,0,0,360
+8.2.1,8.2,clause,Communicating with customers,1,,0,1,370
+8.2.2,8.2,clause,Determining product and service requirements,1,,0,1,380
+8.2.3,8.2,clause,Reviewing product and service requirements,1,R,0,1,390
+8.2.4,8.2,clause,Changes to product and service requirements,1,R,0,1,400
+8.3,8,clause,Design and development,1,,0,0,410
+8.3.1,8.3,clause,Design and development - general,1,,0,1,420
+8.3.2,8.3,clause,Planning design and development,1,R,0,1,430
+8.3.3,8.3,clause,Design and development inputs,1,R,0,1,440
+8.3.4,8.3,clause,Design and development controls,1,R,0,1,450
+8.3.5,8.3,clause,Design and development outputs,1,R,0,1,460
+8.3.6,8.3,clause,Design and development changes,1,R,0,1,470
+8.4,8,clause,"Control of externally provided processes, products and services",1,,0,0,480
+8.4.1,8.4,clause,External provision - general,1,R,0,1,490
+8.4.2,8.4,clause,Type and extent of control over external provision,1,,0,1,500
+8.4.3,8.4,clause,Information given to external providers,1,,0,1,510
+8.5,8,clause,Production and service provision,1,,0,0,520
+8.5.1,8.5,clause,Controlling production and service provision,1,M,0,1,530
+8.5.2,8.5,clause,Identification and traceability,1,R,0,1,540
+8.5.3,8.5,clause,Property of customers or external providers,1,R,0,1,550
+8.5.4,8.5,clause,Preservation,1,,0,1,560
+8.5.5,8.5,clause,Activities after delivery,1,,0,1,570
+8.5.6,8.5,clause,Controlling changes in production and service provision,1,R,0,1,580
+8.6,8,clause,Release of products and services,1,R,0,1,590
+8.7,8,clause,Controlling nonconforming outputs,1,R,0,1,600
+9,,clause,Performance evaluation,1,,0,0,610
+9.1,9,clause,"Monitoring, measurement, analysis and evaluation",1,,0,0,620
+9.1.1,9.1,clause,Monitoring and measurement - general,1,R,0,1,630
+9.1.2,9.1,clause,Customer satisfaction,1,,0,1,640
+9.1.3,9.1,clause,Analysis and evaluation,1,,0,1,650
+9.2,9,clause,Internal audit,1,,0,0,660
+9.2.1,9.2,clause,Internal audit - general,1,,0,1,670
+9.2.2,9.2,clause,Internal audit programme,1,R,0,1,680
+9.3,9,clause,Management review,1,,0,0,690
+9.3.1,9.3,clause,Management review - general,1,,0,1,700
+9.3.2,9.3,clause,Inputs to management review,1,,0,1,710
+9.3.3,9.3,clause,Results of management review,1,R,0,1,720
+10,,clause,Improvement,1,,0,0,730
+10.1,10,clause,Continual improvement,1,,0,1,740
+10.2,10,clause,Nonconformity and corrective action,1,R,0,1,750

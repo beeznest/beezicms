@@ -1,0 +1,40 @@
+standard,edition,req_key,input_code,label,data_source,position
+ISO27001,2022,9.3.2,prev_actions,Status of actions from previous reviews,prev_actions,10
+ISO27001,2022,9.3.2,issues_changes,Changes in external and internal issues,issues_changes,20
+ISO27001,2022,9.3.2,parties_changes,Changes in needs and expectations of interested parties,parties_changes,30
+ISO27001,2022,9.3.2,nc_trends,Nonconformities and corrective actions,nc_trends,40
+ISO27001,2022,9.3.2,monitoring_results,Monitoring and measurement results,monitoring_results,50
+ISO27001,2022,9.3.2,audit_results,Audit results,audit_results,60
+ISO27001,2022,9.3.2,objectives_status,Extent to which objectives are met,objectives_status,70
+ISO27001,2022,9.3.2,party_feedback,Feedback from interested parties,party_feedback,80
+ISO27001,2022,9.3.2,risk_status,Risks and status of their treatment,risk_status,90
+ISO27001,2022,9.3.2,opportunities,Opportunities for continual improvement,opportunities,100
+ISO27001,2022,9.3.2,incidents,Information security incidents (BeezNest choice; supports feedback on performance),incidents,110
+ISO27001,2022,9.3.2,soa_status,SoA implementation status (BeezNest choice),soa_status,120
+ISO9001,2026,9.3.2,prev_actions,Status of actions from previous reviews,prev_actions,10
+ISO9001,2026,9.3.2,issues_changes,Changes in external and internal issues,issues_changes,20
+ISO9001,2026,9.3.2,parties_changes,Changes in needs and expectations of interested parties,parties_changes,30
+ISO9001,2026,9.3.2,nc_trends,Nonconformities and corrective actions,nc_trends,40
+ISO9001,2026,9.3.2,monitoring_results,Monitoring and measurement results,monitoring_results,50
+ISO9001,2026,9.3.2,audit_results,Audit results,audit_results,60
+ISO9001,2026,9.3.2,objectives_status,Extent to which objectives are met,objectives_status,70
+ISO9001,2026,9.3.2,party_feedback,Feedback from interested parties,party_feedback,80
+ISO9001,2026,9.3.2,risk_status,Risks and status of their treatment,risk_status,90
+ISO9001,2026,9.3.2,opportunities,Opportunities for continual improvement,opportunities,100
+ISO9001,2026,9.3.2,customer_satisfaction,Customer satisfaction and feedback,party_feedback,110
+ISO9001,2026,9.3.2,process_performance,Process performance and conformity of products and services,monitoring_results,120
+ISO9001,2026,9.3.2,resources,Adequacy of resources,resources,130
+ISO9001,2026,9.3.2,supplier_performance,Performance of external providers,supplier_performance,140
+ISO9001,2026,9.3.2,risk_actions_effect,Effectiveness of actions on risks,risk_status,150
+ISO9001,2026,9.3.2,opportunity_actions_effect,Effectiveness of actions on opportunities,opportunities,160
+ISO42001,2023,9.3.2,prev_actions,Status of actions from previous reviews,prev_actions,10
+ISO42001,2023,9.3.2,issues_changes,Changes in external and internal issues,issues_changes,20
+ISO42001,2023,9.3.2,parties_changes,Changes in needs and expectations of interested parties,parties_changes,30
+ISO42001,2023,9.3.2,nc_trends,Nonconformities and corrective actions,nc_trends,40
+ISO42001,2023,9.3.2,monitoring_results,Monitoring and measurement results,monitoring_results,50
+ISO42001,2023,9.3.2,audit_results,Audit results,audit_results,60
+ISO42001,2023,9.3.2,objectives_status,Extent to which objectives are met,objectives_status,70
+ISO42001,2023,9.3.2,party_feedback,Feedback from interested parties,party_feedback,80
+ISO42001,2023,9.3.2,risk_status,Risks and status of their treatment,risk_status,90
+ISO42001,2023,9.3.2,opportunities,Opportunities for continual improvement,opportunities,100
+ISO42001,2023,9.3.2,ai_systems,AI systems and impact assessments (BeezNest choice),ai_systems,110
