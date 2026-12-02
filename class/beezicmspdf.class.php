@@ -84,13 +84,24 @@ class BeezicmsPdf
 		$p = new self($db, $user);
 		try {
 			$model->build($p, $obj);
-			return $format === 'odt' ? $p->renderOdt() : $p->render();
+			if ($format === 'odt') {
+				require_once __DIR__.'/beezicmsodt.class.php';
+				$tpl = BeezicmsOdtTemplate::file($slug);
+				return $tpl !== '' ? BeezicmsOdtTemplate::fill($db, $user, $p, $obj, $tpl) : $p->renderOdt();
+			}
+			return $p->render();
 		} catch (Throwable $e) {
 			dol_syslog(__METHOD__.' '.$e->getMessage(), LOG_ERR);
 			$GLOBALS['beezicmsPdfError'] = 'BeezicmsErrorPdf';
 			return null;
 		}
 	}
+
+	/** @var array{title:string,ref:string,status:string,kv:array<string,string>,tables:list<array{section:string,head:list<string>,rows:list<list<string>>}>,sections:list<array{title:string,text:string}>} What was written, as data, for the ODT templates */
+	public $captured = array('title' => '', 'ref' => '', 'status' => '', 'kv' => array(), 'tables' => array(), 'sections' => array());
+
+	/** @var string Title of the section being written */
+	private $curSection = '';
 
 	/**
 	 * @param DoliDB $db   Database
@@ -116,6 +127,9 @@ class BeezicmsPdf
 		$this->title = preg_match('/^Beezicms[A-Za-z_]+$/', $title) === 1 ? $langs->transnoentities($title) : $title;
 		$this->footerRef = $ref;
 		$this->footerStatus = $status;
+		$this->captured['title'] = $this->title;
+		$this->captured['ref'] = $ref;
+		$this->captured['status'] = $status;
 		$this->html = '<h1 style="font-size:16pt">'.dol_escape_htmltag($this->title).'</h1>';
 		if ($ref !== '') {
 			$this->html .= '<p style="color:#555555">'.dol_escape_htmltag($ref).($status !== '' ? ' - '.dol_escape_htmltag($status) : '').'</p>';
@@ -129,7 +143,10 @@ class BeezicmsPdf
 	public function section(string $title): void
 	{
 		global $langs;
-		$this->html .= '<h2 style="font-size:12pt">'.dol_escape_htmltag(preg_match('/^Beezicms[A-Za-z_]+$/', $title) === 1 ? $langs->transnoentities($title) : $title).'</h2>';
+		$title = preg_match('/^Beezicms[A-Za-z_]+$/', $title) === 1 ? $langs->transnoentities($title) : $title;
+		$this->curSection = $title;
+		$this->captured['sections'][] = array('title' => $title, 'text' => '');
+		$this->html .= '<h2 style="font-size:12pt">'.dol_escape_htmltag($title).'</h2>';
 	}
 
 	/**
@@ -138,7 +155,21 @@ class BeezicmsPdf
 	 */
 	public function text(string $text): void
 	{
+		$this->captureText($text);
 		$this->html .= '<p>'.dol_escape_htmltag($text, 0, 1).'</p>';
+	}
+
+	/**
+	 * @param  string $text Text to add to the section being written (for the ODT templates)
+	 * @return void
+	 */
+	private function captureText(string $text): void
+	{
+		if (!$this->captured['sections']) {
+			$this->captured['sections'][] = array('title' => '', 'text' => '');
+		}
+		$i = count($this->captured['sections']) - 1;
+		$this->captured['sections'][$i]['text'] .= ($this->captured['sections'][$i]['text'] === '' ? '' : "\n").$text;
 	}
 
 	/**
@@ -158,6 +189,12 @@ class BeezicmsPdf
 	 */
 	public function keyValues(array $pairs): void
 	{
+		foreach ($pairs as $k => $v) {
+			if (trim((string) $v) !== '') {
+				$this->captured['kv'][(string) $k] = (string) $v;
+				$this->captureText($k.': '.$v);
+			}
+		}
 		$this->html .= '<table cellpadding="3" border="0">';
 		foreach ($pairs as $k => $v) {
 			if (trim((string) $v) === '') {
@@ -201,6 +238,9 @@ class BeezicmsPdf
 	public function table(array $headers, array $rows, array $widths = array()): void
 	{
 		global $langs;
+		$this->captured['tables'][] = array('section' => $this->curSection, 'head' => array_map('strval', $headers), 'rows' => array_map(static function ($r) {
+			return array_map('strval', $r);
+		}, $rows));
 		$n = count($headers);
 		$w = $widths ?: array_fill(0, $n, (int) floor(100 / max(1, $n)));
 		$this->html .= '<table cellpadding="3" border="1" style="font-size:8pt"><thead><tr style="background-color:#e8e8e8">';

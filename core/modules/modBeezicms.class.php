@@ -432,6 +432,8 @@ class modBeezicms extends DolibarrModules
 
 		dol_include_once('/beezicms/class/beezicmsauditoraccess.class.php');
 		(new BeezicmsAuditorAccess($this->db))->ensureGroup($this->rights);
+		dol_include_once('/beezicms/class/beezicmsodt.class.php');
+		BeezicmsOdtTemplate::installDefaults();
 		$dir = dol_buildpath('/beezicms/catalog', 0);
 		if (is_dir($dir) && is_object($user)) {
 			dol_include_once('/beezicms/class/beezicmsimporter.class.php');

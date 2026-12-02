@@ -255,6 +255,8 @@ function beezicmsAdminPrepareHead(): array
 	$h++;
 	$head[$h] = array(dol_buildpath('/beezicms/admin/assistant.php', 1), $langs->trans('BeezicmsAiAssistant'), 'assistant');
 	$h++;
+	$head[$h] = array(dol_buildpath('/beezicms/admin/odt_templates.php', 1), $langs->trans('BeezicmsOdtTemplates'), 'odt');
+	$h++;
 	$head[$h] = array(dol_buildpath('/beezicms/admin/about.php', 1), $langs->trans('BeezicmsAbout'), 'about');
 	$h++;
 	complete_head_from_modules($GLOBALS['conf'], $langs, null, $head, $h, 'beezicms@beezicms');

@@ -56,7 +56,12 @@ $latest = (new BeezicmsAuditTrail($db))->anchor();
 beezicmsCliCheck('the footer prints the audit trail anchor', preg_match('/\b'.$latest['seq'].'\b\s+'.$latest['short'].'/', preg_replace('/\s+/', ' ', $t)) === 1 || strpos(preg_replace('/\s+/', '', $t), (string) $latest['short']) !== false);
 
 // ---- the same content as an editable ODT
+$emptyTpl = sys_get_temp_dir().'/beezempty'.bin2hex(random_bytes(4));
+mkdir($emptyTpl);
+$conf->global->BEEZICMS_SOA_ADDON_PDF_ODT_PATH = $emptyTpl; // no template here: the generated ODT is what is checked
 $odt = BeezicmsPdf::generate($db, $user, 'soa', $soa, 'odt');
+unset($conf->global->BEEZICMS_SOA_ADDON_PDF_ODT_PATH);
+@rmdir($emptyTpl);
 $tmpOdt = tempnam(sys_get_temp_dir(), 'beezchk');
 file_put_contents($tmpOdt, (string) $odt);
 $z = new ZipArchive();
@@ -68,6 +73,77 @@ if ($zopen) {
 	$z->close();
 }
 @unlink($tmpOdt);
+
+// ---- ODT template (spec 8.2): the shipped default is filled by Dolibarr's ODF engine with the content of the PDF model
+require_once __DIR__.'/../../class/beezicmsodt.class.php';
+$tplDir = sys_get_temp_dir().'/beeztpl'.bin2hex(random_bytes(4));
+mkdir($tplDir);
+$conf->global->BEEZICMS_SOA_ADDON_PDF_ODT_PATH = $tplDir;
+beezicmsCliCheck('no template: the generated ODT is used', BeezicmsOdtTemplate::file('soa') === '');
+copy(dirname(__DIR__, 2).'/doctemplates/beezicms/template_soa.odt', $tplDir.'/template_soa.odt');
+beezicmsCliCheck('the template of the directory is found', BeezicmsOdtTemplate::file('soa') === $tplDir.'/template_soa.odt');
+// Dolibarr's ODF engine counts rows in a global called $count, which this script uses for its own closure: keep both apart
+$apart = static function (callable $f) {
+	global $count;
+	$sav = $count;
+	$count = null;
+	try {
+		return $f();
+	} finally {
+		$count = $sav;
+	}
+};
+$tOdt = $apart(static function () use ($db, $user, $soa) {
+	return BeezicmsPdf::generate($db, $user, 'soa', $soa, 'odt');
+});
+$tTmp = tempnam(sys_get_temp_dir(), 'beezchk');
+file_put_contents($tTmp, (string) $tOdt);
+$tz = new ZipArchive();
+$tok = $tz->open($tTmp) === true;
+$tx = $tok ? (string) $tz->getFromName('content.xml') : '';
+beezicmsCliCheck('the template ODT is a zip with well formed content', $tok && $tz->getFromName('mimetype') === 'application/vnd.oasis.opendocument.text' && $tx !== '' && @simplexml_load_string($tx) !== false);
+beezicmsCliCheck('the template is filled: reference, a control and the repeated lines (95 rows for 93 controls and the header)', strpos($tx, (string) $soa->ref) !== false && strpos($tx, 'A.5.1') !== false && substr_count($tx, '<table:table-row') > 90);
+beezicmsCliCheck('no placeholder is left in the filled document', strpos($tx, '{') === false && strpos($tx, '[!--') === false);
+$tTitle = $langs->transnoentities('BeezicmsSoa');
+beezicmsCliCheck('the title and the paraphrase notice come from the user language', strpos($tx, htmlspecialchars($tTitle, ENT_XML1)) !== false && stripos($tx, 'paraphras') !== false);
+if ($tok) {
+	$tz->close();
+}
+@unlink($tTmp);
+foreach (array('riskregister' => null, 'audit' => null, 'mreview' => null) as $tslug => $_) {
+	beezicmsCliCheck('the shipped template of '.$tslug.' is a valid ODT with the engine placeholders', (function () use ($tslug) {
+		$z = new ZipArchive();
+		$ok = $z->open(dirname(__DIR__, 2).'/doctemplates/beezicms/template_'.$tslug.'.odt') === true;
+		$c = $ok ? (string) $z->getFromName('content.xml') : '';
+		return $ok && @simplexml_load_string($c) !== false && strpos($c, '[!-- BEGIN row.lines --]') !== false && $z->getNameIndex(0) === 'mimetype';
+	})());
+}
+$conf->global->BEEZICMS_RISKREGISTER_ADDON_PDF_ODT_PATH = $tplDir;
+copy(dirname(__DIR__, 2).'/doctemplates/beezicms/template_riskregister.odt', $tplDir.'/template_riskregister.odt');
+$rOdt = $apart(static function () use ($db, $user) {
+	return BeezicmsPdf::generate($db, $user, 'riskregister', null, 'odt');
+});
+$rTmp = tempnam(sys_get_temp_dir(), 'beezchk');
+file_put_contents($rTmp, (string) $rOdt);
+$rz = new ZipArchive();
+$rx = $rz->open($rTmp) === true ? (string) $rz->getFromName('content.xml') : '';
+beezicmsCliCheck('the risk register template is filled without leftovers', $rx !== '' && @simplexml_load_string($rx) !== false && strpos($rx, '{') === false && strpos($rx, '[!--') === false);
+@unlink($rTmp);
+// the model class of Dolibarr's naming convention
+require_once dirname(__DIR__, 2).'/core/modules/beezicms/doc/doc_generic_beezicms_soa_odt.modules.php';
+$gm = new doc_generic_beezicms_soa_odt($db);
+$gres = $apart(static function () use ($gm, $soa, $langs) {
+	return $gm->write_file($soa, $langs);
+});
+beezicmsCliCheck('the doc_generic model writes a file from the template', $gres === 1 && is_file($gm->result['fullpath']) && strpos($gm->info($langs), 'template_soa.odt') !== false);
+if (!empty($gm->result['fullpath'])) {
+	@unlink($gm->result['fullpath']);
+}
+foreach ((array) glob($tplDir.'/*') as $tf) {
+	@unlink($tf);
+}
+@rmdir($tplDir);
+unset($conf->global->BEEZICMS_SOA_ADDON_PDF_ODT_PATH, $conf->global->BEEZICMS_RISKREGISTER_ADDON_PDF_ODT_PATH);
 
 // ---- stored as a generated file, also when the record is approved
 $files = new BeezicmsFiles($db);
