@@ -1,4 +1,4 @@
-# BeezICMS - Nederlands. Written by hand. Keys and placeholders follow en_US.
+# BeezICMS - Nederlands. Machine translation by the AI assistant, not reviewed by a native speaker. Keys and placeholders follow en_US.
 Module500100Name=BeezICMS
 Module500100Desc=Geïntegreerd compliancebeheersysteem (ISO/IEC 27001, ISO 9001, ISO/IEC 42001) en auditbeheer
 BeezicmsCompliance=Compliance
@@ -1461,3 +1461,23 @@ BeezicmsErrorAssistantEndpointLocal=Dit eindpunt staat op een adres van het loka
 BeezicmsErrorAssistantEndpointHttp=Een openbaar eindpunt moet https gebruiken, omdat de sleutel met elk verzoek wordt meegestuurd.
 BeezicmsAiAllowLocal=Een lokaal eindpunt toestaan (adres van het lokale of privénetwerk, bijvoorbeeld een model op uw eigen server)
 BeezicmsErrorImportTooBig=Het pakket is te groot na het uitpakken (zie BEEZICMS_IMPORT_MAX_UNPACKED_MB).
+BeezicmsSetting_BEEZICMS_TOP_MANAGEMENT_GROUP_ID=Groep van de directie (id)
+BeezicmsSettingHelp_BEEZICMS_TOP_MANAGEMENT_GROUP_ID=Id van de Dolibarr-gebruikersgroep die de directie vertegenwoordigt. Als dit is ingesteld, kunnen alleen de leden ervan het beveiligingsbeleid, de scope, de Statement of Applicability, het risicobehandelingsplan en de directiebeoordeling goedkeuren en een risico boven de drempel accepteren. Beheerders zijn niet vrijgesteld. 0 = geen beperking.
+BeezicmsErrorTopManagement=Alleen leden van de groep van de directie kunnen dit goedkeuren. Vraag een beheerder de instelling "Groep van de directie" te controleren.
+BeezicmsTopManagementGroupInfo=Groep %s: %d lid/leden
+BeezicmsTopManagementGroupMissing=Deze groep bestaat niet of heeft geen leden: niemand zou kunnen goedkeuren. Corrigeer dit of stel 0 in.
+BeezicmsCronImportTrail=Auditspoorregels van geïmporteerde records
+BeezicmsOdtTemplates=ODT-sjablonen
+BeezicmsOdtTemplatesIntro=De knop "ODT genereren (bewerkbaar)" vult deze sjablonen met de ODF-engine van Dolibarr; zonder sjabloon schrijft hij een eenvoudig document. Bewerk een sjabloon in LibreOffice of Word, behoud de sleutels tussen accolades en upload het hier. De module kopieert zijn standaardsjablonen bij het activeren en overschrijft nooit een bestaand bestand.
+BeezicmsOdtModel=Document
+BeezicmsOdtTemplateFile=Gebruikt sjabloon
+BeezicmsOdtMissing=ontbreekt
+BeezicmsOdtUpload=Vervangen
+BeezicmsOdtDownload=Downloaden
+BeezicmsOdtRestore=Standaardsjabloon herstellen
+BeezicmsOdtUploaded=Het sjabloon is vervangen.
+BeezicmsOdtRestored=Het standaardsjabloon is hersteld.
+BeezicmsErrorOdtInvalid=Dit is geen bruikbaar ODT-bestand (het moet een .odt-tekstdocument zijn binnen de groottelimiet).
+BeezicmsOdtKeys=Sleutels die een sjabloon kan gebruiken
+BeezicmsOdtColumns=De kolommen van een tabel volgen de volgorde van de PDF: {line_c1} is de eerste kolom van de eerste tabel, {line2_c1} die van de tweede. Een segment is een tabelrij die in de eerste cel met [!-- BEGIN row.lines --] begint en in de laatste cel met [!-- END row.lines --] eindigt. Een sleutel die niet in het sjabloon staat, wordt genegeerd.
+BeezicmsHelp_odt_templates=Download het sjabloon dat u wilt wijzigen, bewerk het in LibreOffice of Word en behoud de woorden tussen accolades zoals {object_ref}. | Kies het bewerkte bestand naast het document en klik op Vervangen: alleen een .odt-tekstdocument wordt aanvaard. | Standaardsjabloon herstellen zet het met de module meegeleverde sjabloon terug. | De knop ODT genereren (bewerkbaar) op een fiche gebruikt het sjabloon zodra het bestaat.

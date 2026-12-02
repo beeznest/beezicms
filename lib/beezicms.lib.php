@@ -180,7 +180,7 @@ function beezicmsInstanceSecret(): string
 }
 
 /**
- * Locales of the module that have a hand-written or maintained translation of the interface and may carry a
+ * Locales of the module that have a maintained translation of the interface and may carry a
  * translated catalog: the language part is what the catalog stores (fr_FR, nl_NL, de_DE...).
  *
  * @param  string $locale Locale from $langs->defaultlang (fr_BE, en_US...)

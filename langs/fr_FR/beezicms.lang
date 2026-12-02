@@ -1,4 +1,4 @@
-# BeezICMS - français. Written by hand. Keys and placeholders follow en_US.
+# BeezICMS - français. Machine translation by the AI assistant, not reviewed by a native speaker. Keys and placeholders follow en_US.
 Module500100Name=BeezICMS
 Module500100Desc=Système intégré de gestion de la conformité (ISO/IEC 27001, ISO 9001, ISO/IEC 42001) et gestion des audits
 BeezicmsCompliance=Conformité
@@ -1461,3 +1461,23 @@ BeezicmsErrorAssistantEndpointLocal=Ce point d'accès est une adresse du réseau
 BeezicmsErrorAssistantEndpointHttp=Un point d'accès public doit utiliser https, car la clé est envoyée avec chaque requête.
 BeezicmsAiAllowLocal=Autoriser un point d'accès local (adresse du réseau local ou privé, par exemple un modèle sur votre propre serveur)
 BeezicmsErrorImportTooBig=Le paquet est trop volumineux une fois décompressé (voir BEEZICMS_IMPORT_MAX_UNPACKED_MB).
+BeezicmsSetting_BEEZICMS_TOP_MANAGEMENT_GROUP_ID=Groupe de la direction (id)
+BeezicmsSettingHelp_BEEZICMS_TOP_MANAGEMENT_GROUP_ID=Identifiant du groupe d'utilisateurs Dolibarr qui représente la direction. S'il est renseigné, seuls ses membres peuvent approuver la politique de sécurité, le périmètre, la déclaration d'applicabilité, le plan de traitement des risques et la revue de direction, et accepter un risque au-dessus du seuil. Les administrateurs ne sont pas exemptés. 0 = aucune restriction.
+BeezicmsErrorTopManagement=Seuls les membres du groupe de la direction peuvent approuver ceci. Demandez à un administrateur de vérifier le réglage « Groupe de la direction ».
+BeezicmsTopManagementGroupInfo=Groupe %s : %d membre(s)
+BeezicmsTopManagementGroupMissing=Ce groupe n'existe pas ou n'a aucun membre : personne ne pourrait approuver. Corrigez-le ou mettez 0.
+BeezicmsCronImportTrail=Lignes du journal d'audit des enregistrements importés
+BeezicmsOdtTemplates=Modèles ODT
+BeezicmsOdtTemplatesIntro=Le bouton « Générer l'ODT (modifiable) » remplit ces modèles avec le moteur ODF de Dolibarr ; sans modèle il écrit un document simple. Modifiez un modèle dans LibreOffice ou Word, gardez les clés entre accolades, puis téléversez-le ici. Le module copie ses modèles par défaut à l'activation et n'écrase jamais un fichier existant.
+BeezicmsOdtModel=Document
+BeezicmsOdtTemplateFile=Modèle utilisé
+BeezicmsOdtMissing=absent
+BeezicmsOdtUpload=Remplacer
+BeezicmsOdtDownload=Télécharger
+BeezicmsOdtRestore=Rétablir le modèle par défaut
+BeezicmsOdtUploaded=Le modèle est remplacé.
+BeezicmsOdtRestored=Le modèle par défaut est rétabli.
+BeezicmsErrorOdtInvalid=Ce n'est pas un fichier ODT utilisable (ce doit être un document texte .odt dans la limite de taille).
+BeezicmsOdtKeys=Clés utilisables dans un modèle
+BeezicmsOdtColumns=Les colonnes d'un tableau suivent l'ordre du PDF : {line_c1} est la première colonne du premier tableau, {line2_c1} celle du second. Un segment est une ligne de tableau qui commence par [!-- BEGIN row.lines --] dans sa première cellule et finit par [!-- END row.lines --] dans sa dernière. Une clé absente du modèle est simplement ignorée.
+BeezicmsHelp_odt_templates=Téléchargez le modèle à modifier, éditez-le dans LibreOffice ou Word et gardez les mots entre accolades comme {object_ref}. | Choisissez le fichier modifié à côté du document puis cliquez sur Remplacer : seul un document texte .odt est accepté. | Rétablir le modèle par défaut remet le modèle livré avec le module. | Le bouton Générer l'ODT (modifiable) d'une fiche utilise le modèle dès qu'il existe.
