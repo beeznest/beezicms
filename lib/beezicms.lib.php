@@ -637,3 +637,23 @@ function beezicmsHelpToggle(): void
 	print 'try { if (window.localStorage.getItem("beezicmsHelp") === "1") { set(true); } } catch (e) {}';
 	print '}());</script>';
 }
+
+/**
+ * Whether a user may approve the records that top management approves (security policy, scope, Statement of Applicability, risk
+ * treatment plan, management review, risk acceptance above the threshold). When BEEZICMS_TOP_MANAGEMENT_GROUP_ID is empty nobody is
+ * restricted; when it is set, only members of that Dolibarr user group may (the module right is still required). Administrators
+ * are not exempt: the auditor asks who actually approved.
+ *
+ * @param  User $user User
+ * @return bool
+ */
+function beezicmsIsTopManagement($user): bool
+{
+	global $db, $conf;
+	$gid = getDolGlobalInt('BEEZICMS_TOP_MANAGEMENT_GROUP_ID', 0);
+	if ($gid <= 0) {
+		return true;
+	}
+	$r = $db->query("SELECT 1 FROM ".MAIN_DB_PREFIX."usergroup_user WHERE fk_user = ".(int) $user->id." AND fk_usergroup = ".$gid." AND entity IN (0, ".(int) $conf->entity.") LIMIT 1");
+	return (bool) ($r && $db->num_rows($r) > 0);
+}

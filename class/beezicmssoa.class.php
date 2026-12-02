@@ -370,4 +370,14 @@ class BeezicmsSoa extends BeezicmsCommonObject
 		fclose($h);
 		return $s;
 	}
+
+	/**
+	 * Approved by the top management group when one is configured (spec D6).
+	 *
+	 * @return bool
+	 */
+	public function requiresTopManagement(): bool
+	{
+		return true;
+	}
 }

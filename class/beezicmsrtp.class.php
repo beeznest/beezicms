@@ -240,4 +240,14 @@ class BeezicmsRtp extends BeezicmsCommonObject
 		}
 		return array('total' => $t, 'done' => $d, 'late' => $l);
 	}
+
+	/**
+	 * Approved by the top management group when one is configured (spec D6).
+	 *
+	 * @return bool
+	 */
+	public function requiresTopManagement(): bool
+	{
+		return true;
+	}
 }

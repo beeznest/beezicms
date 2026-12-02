@@ -242,4 +242,16 @@ class BeezicmsDocVersion extends BeezicmsCommonObject
 		}
 		return $res;
 	}
+
+	/**
+	 * A version of a policy is approved by the top management group when one is configured (spec D6).
+	 *
+	 * @return bool
+	 */
+	public function requiresTopManagement(): bool
+	{
+		$r = $this->db->query("SELECT doc_type FROM ".MAIN_DB_PREFIX."beezicms_doc WHERE rowid = ".(int) $this->fk_doc);
+		$o = $r ? $this->db->fetch_object($r) : null;
+		return $o && (string) $o->doc_type === 'policy';
+	}
 }

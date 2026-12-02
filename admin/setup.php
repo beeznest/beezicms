@@ -32,6 +32,7 @@ $settings = array(
 	'BEEZICMS_REMINDER_LEAD_DAYS' => array('int', '14', 0, 365),
 	'BEEZICMS_ESCALATION_DAYS' => array('int', '14', 0, 365),
 	'BEEZICMS_MANAGER_USER_ID' => array('int', '0', 0, 999999),
+	'BEEZICMS_TOP_MANAGEMENT_GROUP_ID' => array('int', '0', 0, 999999),
 	'BEEZICMS_COMPETENCE_WARN_DAYS' => array('int', '60', 0, 365),
 	'BEEZICMS_EXPORT_SYNC_MAX_FILES' => array('int', '200', 1, 100000),
 	'BEEZICMS_EXPORT_OFFICIAL_TEXT' => array('bool', '0'),
@@ -94,6 +95,11 @@ foreach ($settings as $name => $def) {
 		print '</select>';
 	} else {
 		print '<input type="number" class="flat width75" name="'.$name.'" min="'.$def[2].'" max="'.$def[3].'" value="'.(int) $current.'">';
+		if ($name === 'BEEZICMS_TOP_MANAGEMENT_GROUP_ID' && (int) $current > 0) {
+			$rg = $db->query("SELECT g.nom, (SELECT COUNT(*) FROM ".MAIN_DB_PREFIX."usergroup_user u WHERE u.fk_usergroup = g.rowid) AS n FROM ".MAIN_DB_PREFIX."usergroup g WHERE g.rowid = ".(int) $current);
+			$og = $rg ? $db->fetch_object($rg) : null;
+			print $og && (int) $og->n > 0 ? '<br><span class="opacitymedium small">'.dol_escape_htmltag($langs->trans('BeezicmsTopManagementGroupInfo', (string) $og->nom, (int) $og->n)).'</span>' : '<br><span class="warning small">'.dol_escape_htmltag($langs->trans('BeezicmsTopManagementGroupMissing')).'</span>';
+		}
 	}
 	print '</td><td class="small">'.$langs->trans('BeezicmsSettingHelp_'.$name).'</td></tr>';
 }

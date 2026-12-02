@@ -351,6 +351,9 @@ class BeezicmsRisk extends BeezicmsCommonObject
 		if ($this->residualAboveThreshold() && !$confirmAbove) {
 			return $this->fail('BeezicmsErrorRiskAboveThreshold');
 		}
+		if ($this->residualAboveThreshold() && !beezicmsIsTopManagement($user)) {
+			return $this->fail('BeezicmsErrorTopManagement');
+		}
 		$now = dol_now();
 		$esc = $comment === '' ? 'NULL' : "'".$this->db->escape((string) $comment)."'";
 		$this->pendingColumnsSql = ", acceptance_status = 1, fk_user_accept = ".(int) $user->id.", date_accept = '".$this->db->idate($now)."', accept_comment = ".$esc;

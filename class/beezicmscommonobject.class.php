@@ -223,6 +223,16 @@ abstract class BeezicmsCommonObject extends CommonObject
 	}
 
 	/**
+	 * Whether approving this record is reserved to the top management group (BEEZICMS_TOP_MANAGEMENT_GROUP_ID, spec D6).
+	 *
+	 * @return bool
+	 */
+	public function requiresTopManagement(): bool
+	{
+		return false;
+	}
+
+	/**
 	 * Whether a record is frozen (approved or superseded: content changes need a new version).
 	 *
 	 * @return bool
@@ -685,6 +695,9 @@ abstract class BeezicmsCommonObject extends CommonObject
 		}
 		if (!$this->can($user, 'approve')) {
 			return $this->fail('BeezicmsErrorRights');
+		}
+		if ($this->requiresTopManagement() && !beezicmsIsTopManagement($user)) {
+			return $this->fail('BeezicmsErrorTopManagement');
 		}
 		$check = beezicmsApprovalCheck(getDolGlobalInt('BEEZICMS_APPROVAL_SEPARATION', 1), (int) $this->fk_user_creat === (int) $user->id, (string) $justification);
 		if (!$check['ok']) {
