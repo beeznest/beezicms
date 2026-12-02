@@ -25,7 +25,7 @@ The spec says "ICMS" / `icms`. The maintainer decided (28 November 2026) that th
 | PDF / ODT models `pdf_icms_soa`, `doc_generic_icms_soa_odt` | `pdf_beezicms_soa`, `doc_generic_beezicms_soa_odt` |
 | numbering `mod_icms_risk_standard`, refs `RSK-2027-0001` | `mod_beezicms_risk_standard`; the reference prefixes (`RSK-`, `DOC-`...) are unchanged |
 | cron classes, boxes, CSS (`icms.css.php`), dashboard `icmsindex.php` | `beezicms...` / `beezicms.css.php` / `beezicmsindex.php` |
-| REST resource path `/icms/...`, class `IcmsApi` | `/beezicms/...`, `BeezicmsApi` (`api_beezicms.class.php`) |
+| REST resource path `/icms/...`, class `IcmsApi` | `/beezicms/...`, class `Beezicms` without the `Api` suffix, because Dolibarr registers a class named `FooApi` under `/fooapi` (`api_beezicms.class.php`) |
 | external-auditor group "ICMS external auditors (read only)" | "BeezICMS external auditors (read only)" |
 
 A sentence in the spec that says "ICMS" as a concept (the management system itself, "Integrated Compliance Management System") may stay as the concept; anything a user sees as the module's name says BeezICMS. Never create a file, constant, table or **column** with a bare `icms` in its name: the two spec columns that did are `addressed_by_icms` (interested party), now `addressed_by_system`, and `icms_change_needed` (nonconformity), now `system_change_needed`.

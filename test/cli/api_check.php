@@ -67,7 +67,7 @@ $conf->global->BEEZICMS_APPROVAL_SEPARATION = '0';
 beezicmsCliBegin();
 $writer = $stub(871, array('context' => array('read', 'write', 'delete', 'approve'), 'risk' => array('read'), 'incident' => array('read', 'write'), 'trail' => array('read'), 'catalog' => array('read')));
 $nobody = $stub(872, array());
-$api = new BeezicmsApi();
+$api = new Beezicms();
 DolibarrApiAccess::$user = $writer;
 
 // ---- API2: rights

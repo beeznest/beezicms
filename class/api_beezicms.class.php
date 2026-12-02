@@ -33,7 +33,7 @@ dol_include_once('/beezicms/class/beezicmsack.class.php');
  * @access protected
  * @class  DolibarrApiAccess {@requires user,external}
  */
-class BeezicmsApi extends DolibarrApi
+class Beezicms extends DolibarrApi
 {
 	/** @var array<string,string> Resource name => register slug */
 	private const RESOURCES = array(
@@ -123,7 +123,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Output of a record: the declared fields (never the private note unless the caller may write), with id, reference and status.
 	 *
 	 * @param  BeezicmsCommonObject $obj Object
-	 * @return array<string,mixed>
+	 * @return array
 	 */
 	private function out($obj): array
 	{
@@ -145,7 +145,7 @@ class BeezicmsApi extends DolibarrApi
 	 * YYYY-MM-DD HH:MM or a timestamp; a multi-select is an array of codes.
 	 *
 	 * @param  BeezicmsCommonObject $obj  Object
-	 * @param  array<string,mixed>  $data Body
+	 * @param  array  $data Body
 	 * @return void
 	 * @throws RestException 400 Unknown or read-only field
 	 */
@@ -206,7 +206,7 @@ class BeezicmsApi extends DolibarrApi
 	 * @param  int    $limit      Limit for list
 	 * @param  int    $page       Page number
 	 * @param  string $sqlfilters Filter, Dolibarr syntax, for example (t.status:=:2)
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET {resource}
 	 *
@@ -254,7 +254,7 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string $resource Resource name
 	 * @param  int    $id       Id of the record
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET {resource}/{id}
 	 *
@@ -272,8 +272,8 @@ class BeezicmsApi extends DolibarrApi
 	 * The body holds the fields of the register (see GET of an existing record for the names). A reference is generated.
 	 *
 	 * @param  string              $resource     Resource name
-	 * @param  array<string,mixed> $request_data Fields
-	 * @return array<string,mixed>
+	 * @param  array $request_data Fields
+	 * @return array
 	 *
 	 * @url POST {resource}
 	 *
@@ -297,8 +297,8 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id of the record
-	 * @param  array<string,mixed> $request_data Fields to change
-	 * @return array<string,mixed>
+	 * @param  array $request_data Fields to change
+	 * @return array
 	 *
 	 * @url PUT {resource}/{id}
 	 *
@@ -326,7 +326,7 @@ class BeezicmsApi extends DolibarrApi
 	 * @param  string $resource Resource name
 	 * @param  int    $id       Id of the record
 	 * @param  string $reason   Reason (written to the trail)
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url DELETE {resource}/{id}
 	 *
@@ -351,7 +351,7 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string $resource Resource name
 	 * @param  int    $id       Id
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/submit
 	 */
@@ -369,8 +369,8 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id
-	 * @param  array<string,mixed> $request_data comment, justification
-	 * @return array<string,mixed>
+	 * @param  array $request_data comment, justification
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/approve
 	 */
@@ -389,8 +389,8 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id
-	 * @param  array<string,mixed> $request_data reason
-	 * @return array<string,mixed>
+	 * @param  array $request_data reason
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/withdraw
 	 */
@@ -408,8 +408,8 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id
-	 * @param  array<string,mixed> $request_data reason
-	 * @return array<string,mixed>
+	 * @param  array $request_data reason
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/reactivate
 	 */
@@ -427,7 +427,7 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string $resource Resource name
 	 * @param  int    $id       Id
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/newversion
 	 */
@@ -446,8 +446,8 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id
-	 * @param  array<string,mixed> $request_data comment
-	 * @return array<string,mixed>
+	 * @param  array $request_data comment
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/markreviewed
 	 */
@@ -468,8 +468,8 @@ class BeezicmsApi extends DolibarrApi
 	 * @param  string              $resource     Resource name
 	 * @param  int                 $id           Id
 	 * @param  string              $name         Action name
-	 * @param  array<string,mixed> $request_data Values asked by the action (for example reason, result, evidence, date)
-	 * @return array<string,mixed>
+	 * @param  array $request_data Values asked by the action (for example reason, result, evidence, date)
+	 * @return array
 	 *
 	 * @url POST {resource}/{id}/workflow/{name}
 	 */
@@ -495,7 +495,7 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  string $resource Resource name
 	 * @param  int    $id       Id
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET {resource}/{id}/workflow
 	 */
@@ -519,7 +519,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Lines of a Statement of Applicability
 	 *
 	 * @param  int $id Id of the SoA
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET soas/{id}/lines
 	 */
@@ -538,7 +538,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Inputs of a management review
 	 *
 	 * @param  int $id Id of the review
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET mreviews/{id}/inputs
 	 */
@@ -556,8 +556,8 @@ class BeezicmsApi extends DolibarrApi
 	 * Append an entry to the timeline of an incident (entries are never edited)
 	 *
 	 * @param  int                 $id           Id of the incident
-	 * @param  array<string,mixed> $request_data entry
-	 * @return array<string,mixed>
+	 * @param  array $request_data entry
+	 * @return array
 	 *
 	 * @url POST incidents/{id}/log
 	 */
@@ -575,7 +575,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Raise a nonconformity from an incident (the links are carried over)
 	 *
 	 * @param  int $id Id of the incident
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url POST incidents/{id}/raise-nc
 	 */
@@ -593,8 +593,8 @@ class BeezicmsApi extends DolibarrApi
 	 * Add a measurement to an objective
 	 *
 	 * @param  int                 $id           Id of the objective
-	 * @param  array<string,mixed> $request_data value, date (YYYY-MM-DD, default today), comment
-	 * @return array<string,mixed>
+	 * @param  array $request_data value, date (YYYY-MM-DD, default today), comment
+	 * @return array
 	 *
 	 * @url POST objectives/{id}/measurements
 	 */
@@ -617,7 +617,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Heat map of the risks: counts per likelihood and impact
 	 *
 	 * @param  int $residual 1 for the residual scores, 0 for the inherent ones
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET risks/heatmap
 	 */
@@ -632,7 +632,7 @@ class BeezicmsApi extends DolibarrApi
 	/**
 	 * Standards of the catalog
 	 *
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET standards
 	 */
@@ -651,7 +651,7 @@ class BeezicmsApi extends DolibarrApi
 	 *
 	 * @param  int    $id   Id of the standard
 	 * @param  string $kind clause, control_group, control or empty
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET standards/{id}/requirements
 	 */
@@ -670,7 +670,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Mappings of a requirement to the Harmonized Structure and to other standards
 	 *
 	 * @param  int $id Id of the requirement
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET requirements/{id}/mappings
 	 */
@@ -689,7 +689,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Records that evidence a requirement: the default evidence of the object types and the links added by hand
 	 *
 	 * @param  int $id Id of the requirement
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET requirements/{id}/evidence
 	 */
@@ -711,7 +711,7 @@ class BeezicmsApi extends DolibarrApi
 	/**
 	 * Export of the catalog in the import format (file name => CSV content, with the translated titles)
 	 *
-	 * @return array<string,string>
+	 * @return array
 	 *
 	 * @url GET catalog/export
 	 */
@@ -725,8 +725,8 @@ class BeezicmsApi extends DolibarrApi
 	 * Import a catalog package given as JSON ({"manifest":{},"standards":[],"requirements":{"CODE|EDITION":[]},"mapping":[],...}).
 	 * dry_run is 1 by default: the report only says what would change (rules R1 to R8: idempotent, never deletes).
 	 *
-	 * @param  array<string,mixed> $request_data package (the JSON package) and dry_run (default 1)
-	 * @return array<string,mixed>
+	 * @param  array $request_data package (the JSON package) and dry_run (default 1)
+	 * @return array
 	 *
 	 * @url POST catalog/import
 	 */
@@ -753,7 +753,7 @@ class BeezicmsApi extends DolibarrApi
 	 * @param  string $date_to     YYYY-MM-DD
 	 * @param  int    $limit       Limit for list
 	 * @param  int    $page        Page number
-	 * @return array<int,array<string,mixed>>
+	 * @return array>
 	 *
 	 * @url GET audittrail
 	 */
@@ -787,7 +787,7 @@ class BeezicmsApi extends DolibarrApi
 	/**
 	 * Verify the audit trail chain now and return the result with the current anchor
 	 *
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET audittrail/verify
 	 */
@@ -804,7 +804,7 @@ class BeezicmsApi extends DolibarrApi
 	/**
 	 * Figures of the dashboard as JSON
 	 *
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET dashboard
 	 */
@@ -849,8 +849,8 @@ class BeezicmsApi extends DolibarrApi
 	/**
 	 * Request an evidence package. Small packages are built at once, large ones by the scheduled job: read the status with GET exports/{id}.
 	 *
-	 * @param  array<string,mixed> $request_data standard (code such as ISO27001 or empty for all active), date_from, date_to (YYYY-MM-DD), files, private_notes, personal, trail (0 or 1)
-	 * @return array<string,mixed>
+	 * @param  array $request_data standard (code such as ISO27001 or empty for all active), date_from, date_to (YYYY-MM-DD), files, private_notes, personal, trail (0 or 1)
+	 * @return array
 	 *
 	 * @url POST exports
 	 */
@@ -882,7 +882,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Status of an evidence package
 	 *
 	 * @param  int $id Id of the package
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET exports/{id}
 	 */
@@ -900,7 +900,7 @@ class BeezicmsApi extends DolibarrApi
 	 * Download a ready evidence package (the zip file, base64 encoded; the download is written to the audit trail)
 	 *
 	 * @param  int $id Id of the package
-	 * @return array<string,mixed>
+	 * @return array
 	 *
 	 * @url GET exports/{id}/download
 	 */
@@ -924,7 +924,7 @@ class BeezicmsApi extends DolibarrApi
 
 	/**
 	 * @param  BeezicmsExportPkg $job Package
-	 * @return array<string,mixed>
+	 * @return array
 	 */
 	private function packageOut(BeezicmsExportPkg $job): array
 	{
@@ -936,8 +936,8 @@ class BeezicmsApi extends DolibarrApi
 	 * acknowledgement is recorded for that user.
 	 *
 	 * @param  int                 $id           Id of the document version
-	 * @param  array<string,mixed> $request_data user_id, comment
-	 * @return array<string,mixed>
+	 * @param  array $request_data user_id, comment
+	 * @return array
 	 *
 	 * @url POST docversions/{id}/acknowledge
 	 */

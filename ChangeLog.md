@@ -41,7 +41,7 @@ All notable changes of BeezICMS. The format follows [Keep a Changelog](https://k
 - Built for Dolibarr 24.0 and 25 (the spec said 25 only).
 
 - Outputs: PDF models for the SoA, audit report, management review minutes, AI impact assessment, risk register, documented information register and legal register, each also as an editable ODT; the file is stored with the record (trail event `_FILE_GENERATE`, never replaced). `test/cli/pdf_check.php`: 18 checks.
-- REST API `BeezicmsApi` (read and write, workflow, catalog, trail, dashboard, exports, acknowledgements). `test/cli/api_check.php`.
+- REST API (class `Beezicms`, base path `/api/index.php/beezicms/`) (read and write, workflow, catalog, trail, dashboard, exports, acknowledgements). `test/cli/api_check.php`.
 - Evidence package (zip with `SHA256SUMS.txt` and the trail anchor), queue cron job and download through `document.php`. `test/cli/export_check.php`.
 - Three home boxes, hook on the third party card, trigger forwarding module events, external auditor accounts with expiry and view logging, KPI snapshot cron job, user tab. `test/cli/integration_check.php`.
 - Document acknowledgements with rate per document. `test/cli/ack_check.php`.
