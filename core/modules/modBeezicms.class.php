@@ -256,6 +256,21 @@ class modBeezicms extends DolibarrModules
 			'priority' => 56,
 		);
 
+		$this->cronjobs[7] = array(
+			'label' => 'BeezicmsCronImportTrail',
+			'jobtype' => 'method',
+			'class' => '/beezicms/class/beezicmsimporttrail.class.php',
+			'objectname' => 'BeezicmsImportTrail',
+			'method' => 'run',
+			'parameters' => '',
+			'comment' => 'Writes the audit trail rows of the records loaded with the Dolibarr Import module',
+			'frequency' => 1,
+			'unitfrequency' => 3600,
+			'status' => 1,
+			'test' => 'isModEnabled("beezicms")',
+			'priority' => 57,
+		);
+
 		// Permissions (spec 9.3). Ids are numero + a three-digit suffix: family index * 10 + permission index.
 		$families = array(
 			'catalog' => array(array('read', 'Read the standards catalog', 1), array('write', 'Import and edit the standards catalog and its translations', 0)),
@@ -355,8 +370,42 @@ class modBeezicms extends DolibarrModules
 			$this->menu[$m++] = array('fk_menu' => $parent, 'type' => 'left', 'titre' => $l[0], 'mainmenu' => 'beezicms', 'leftmenu' => $l[1], 'url' => $l[2], 'langs' => 'beezicms@beezicms', 'position' => 1000 + $l[4], 'enabled' => $enabled, 'perms' => $l[3], 'target' => '', 'user' => 2);
 		}
 
+		// Profiles of Dolibarr's Export and Import modules (spec 8.4), built from the register classes (lib/beezicmsprofiles.lib.php).
+		// The import profiles are offered only to a user who may write the register: the core importer checks no module right.
+		global $user;
+		require_once dirname(__DIR__, 2).'/lib/beezicmsprofiles.lib.php';
 		$this->export_code = array();
+		$r = 0;
+		foreach (beezicmsExportProfiles($db) as $p) {
+			$this->export_code[$r] = $p['code'];
+			$this->export_label[$r] = $p['label'];
+			$this->export_icon[$r] = 'generic';
+			$this->export_permission[$r] = $p['permission'];
+			$this->export_fields_array[$r] = $p['fields'];
+			$this->export_TypeFields_array[$r] = $p['types'];
+			$this->export_entities_array[$r] = array();
+			$this->export_sql_start[$r] = 'SELECT DISTINCT ';
+			$this->export_sql_end[$r] = $p['sql_end'];
+			$r++;
+		}
 		$this->import_code = array();
+		$r = 0;
+		foreach (beezicmsImportProfiles($db, $user ?? null) as $p) {
+			$this->import_code[$r] = $p['code'];
+			$this->import_label[$r] = $p['label'];
+			$this->import_icon[$r] = 'generic';
+			$this->import_entities_array[$r] = array();
+			$this->import_tables_array[$r] = array('t' => $p['table']);
+			$this->import_tables_creator_array[$r] = array('t' => $p['creator']);
+			$this->import_fields_array[$r] = $p['fields'];
+			$this->import_fieldshidden_array[$r] = $p['hidden'];
+			$this->import_regex_array[$r] = $p['regex'];
+			$this->import_examplevalues_array[$r] = $p['example'];
+			$this->import_convertvalue_array[$r] = $p['convert'];
+			$this->import_updatekeys_array[$r] = array();
+			$this->import_run_sql_after_array[$r] = array();
+			$r++;
+		}
 	}
 
 	/**

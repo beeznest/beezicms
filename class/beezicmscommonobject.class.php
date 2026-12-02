@@ -24,6 +24,7 @@ if (!defined('DOL_DOCUMENT_ROOT')) {
 require_once DOL_DOCUMENT_ROOT.'/core/class/commonobject.class.php';
 require_once __DIR__.'/beezicmsaudittrail.class.php';
 require_once __DIR__.'/../lib/beezicms.lib.php';
+require_once __DIR__.'/beezicmsimporttrail.class.php';
 
 /**
  * Base of the BeezICMS objects.
@@ -507,6 +508,9 @@ abstract class BeezicmsCommonObject extends CommonObject
 		if (!$this->can($user, 'write')) {
 			return $this->fail('BeezicmsErrorRights');
 		}
+		if (!BeezicmsImportTrail::ensure($this)) {
+			return $this->fail('BeezicmsErrorDatabase');
+		}
 		$class = get_class($this);
 		$old = new $class($this->db);
 		if ($old->fetch((int) $this->id) <= 0) {
@@ -567,6 +571,9 @@ abstract class BeezicmsCommonObject extends CommonObject
 		if ((int) $this->status !== self::STATUS_DRAFT) {
 			return $this->fail('BeezicmsErrorDeleteNotDraft');
 		}
+		if (!BeezicmsImportTrail::ensure($this)) {
+			return $this->fail('BeezicmsErrorDatabase');
+		}
 		if (trim((string) $reason) === '') {
 			return $this->fail('BeezicmsErrorReasonRequired');
 		}
@@ -606,6 +613,9 @@ abstract class BeezicmsCommonObject extends CommonObject
 		$old = (int) $this->status;
 		if ($new !== $old && !in_array($new, $this->transitions[$old] ?? array(), true)) {
 			return $this->fail('BeezicmsErrorBadTransition');
+		}
+		if (!BeezicmsImportTrail::ensure($this)) {
+			return $this->fail('BeezicmsErrorDatabase');
 		}
 		$extra = $this->extraColumnsSql();
 		$this->db->begin();
