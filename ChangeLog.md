@@ -9,7 +9,7 @@ All notable changes of BeezICMS. The format follows [Keep a Changelog](https://k
 - Shared standards catalog loaded on activation: Harmonized Structure, ISO/IEC 27001:2022 (93 controls), ISO 9001:2026, ISO/IEC 42001:2023 (38 controls), with mappings, default evidence links and management review inputs. Titles are paraphrases.
 - Catalog importer (CSV, JSON and zip package; dry run, confirmation, idempotent, never deletes) and export in the same format. Pages: standards, requirements, import and export.
 - Hash-chained audit trail with optional HMAC, daily verification, viewer, CSV export ending with the anchor.
-- Translation flow: language files for every locale Dolibarr supplies (`en_US`, `fr_FR`, `nl_NL` by hand, the others machine translations not reviewed by a native speaker), translated catalog titles (`title_<lang>` columns, locale fallback), a translation page with optional AI translation (off by default, preview, review), `test/cli/lang_check.php`.
+- Translation flow: language files for every locale Dolibarr supplies (`en_US` is the source; `fr_FR` and `nl_NL` were written by the AI assistant that built the module, the others are machine translations; none has been reviewed by a native speaker), translated catalog titles (`title_<lang>` columns, locale fallback), a translation page with optional AI translation (off by default, preview, review), `test/cli/lang_check.php`.
 - Setup page and dashboard (catalog and trail tiles).
 - Checks: `catalog_files_check.php`, `logic_check.php`, `catalog_check.php`, `lang_check.php`.
 
@@ -53,3 +53,10 @@ All notable changes of BeezICMS. The format follows [Keep a Changelog](https://k
 - CSV exports of the change log and of the catalog neutralise cells that a spreadsheet would run as a formula (`beezicmsCsvSafe()`).
 - AI assistant endpoint: a public endpoint must use https; an address of the local or private network is refused unless an administrator ticks "Allow a local endpoint" (`BEEZICMS_ASSISTANT_ALLOW_LOCAL`); calls to a public host verify the certificate and cannot reach the internal network.
 - Catalog zip import: limit of 200 entries and of `BEEZICMS_IMPORT_MAX_UNPACKED_MB` (default 20) megabytes once unpacked, enforced while reading (Dolibarr has no such limit to reuse).
+
+### Added (profiles, templates, top management)
+- Dolibarr Export profiles for 16 registers and Import profiles for assets, risks, parties, issues, legal requirements and suppliers (spec 8.4), with the audit trail row written afterwards (`BeezicmsImportTrail`, hourly cron job) and before any later change of the record. `test/cli/profiles_check.php`.
+- ODT templates for the SoA, the risk register, the audit report and the management review minutes (Dolibarr ODF engine, default files copied when the module is enabled, administration page Setup > ODT templates, Dolibarr model classes `doc_generic_beezicms_*_odt`).
+- `BEEZICMS_TOP_MANAGEMENT_GROUP_ID`: approval of the top management records is reserved to the members of a Dolibarr user group (spec D6). `test/cli/topmgmt_check.php`.
+- Translations of these strings are machine translations (`fr_FR` and `nl_NL` included) that no native speaker has reviewed.
+
